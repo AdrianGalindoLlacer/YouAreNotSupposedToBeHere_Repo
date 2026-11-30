@@ -5,33 +5,32 @@ public class PSC_PlayerController2 : MonoBehaviour
 {
     #region General variables
     [Header("Movement")]
-    public float Speed = 3f;
+    [SerializeField] float Speed = 3f;
+    [SerializeField] float SprintSpeed = 6f;
     [SerializeField] float MaxForce = 1f; //Fuerza de arranque
-    [SerializeField] Vector2 moveInput;
     [SerializeField] float RotationSpeed = 10f; // Velocidad de rotacion
     [SerializeField] LayerMask InteractLayer; //Capa donde el interactor buscara colisiones
     [SerializeField] EN_IntTags interact = EN_IntTags.Null; //Variable que guarda los tipos de colisiones con las que interactua el interactor
     [SerializeField] float RadioInter = 0.1f; //Radio de busqueda del interactor
+    private float moveSpeed;
+    Vector2 moveInput;
     public bool Block; // Bool que bloque el movimiento por completo del jugador
+    private bool Run;
 
     [Header("mechanics")]
-    public int Ammo; //Municion del arma total
     [SerializeField] bool CanShoot; //Bool que impide al jugador disparar
     public bool Hide; // bool que indica que el jugador esta escondido
     public EN_IntTags Interact => interact;
     private Collider interactCollider; // Almacena el collider del interactor
-    private bool Dcount;
 
     [Header("Referencias a componentes")]
-    [SerializeField] Transform Interactor; //almacena el transform del interactor
-    [SerializeField] Transform ShootPoint; //almacena el transform de donde salen las balas
-    [SerializeField] GameObject Bullet; //almacena las balas
-    [SerializeField] MAN_Health Health;
-    [SerializeField] MAN_SceneManager Manager;
-    [SerializeField] MAN_Player2SoundController soundC;
+    [SerializeField] private Transform Interactor; //almacena el transform del interactor
+    private MAN_Health Health;
+    private MAN_Player2SoundController soundC;
     private bool notwsound;
-    Rigidbody rb; //almacena el rigidbody del jugador
-    Animator anim; //almacena el animator del jugador
+    private Rigidbody rb; //almacena el rigidbody del jugador
+    private Animator anim; //almacena el animator del jugador
+    private PSC_PlayerShoot2 shoot; //almacena el script de disparo del jugador
 
 
 
@@ -39,6 +38,9 @@ public class PSC_PlayerController2 : MonoBehaviour
 
     private void Awake()
     {
+        Health = FindFirstObjectByType<MAN_Health>();
+        soundC = FindFirstObjectByType<MAN_Player2SoundController>();
+        shoot = GetComponent<PSC_PlayerShoot2>();
         rb = GetComponent<Rigidbody>();
         anim = GetComponent<Animator>();
     }
@@ -92,9 +94,11 @@ public class PSC_PlayerController2 : MonoBehaviour
 
     void Movement()
     {
-
+        if (Block) return;
+        if (Run) moveSpeed = SprintSpeed;
+        else moveSpeed = Speed;
         Vector3 currentVelocity = rb.linearVelocity;
-        Vector3 targetVelocity = new Vector3(moveInput.x, 0, moveInput.y) * Speed;
+        Vector3 targetVelocity = new Vector3(moveInput.x, 0, moveInput.y) * moveSpeed;
         Vector3 velocityChange = targetVelocity - currentVelocity;
         velocityChange = new Vector3(velocityChange.x, 0, velocityChange.z);
         velocityChange = Vector3.ClampMagnitude(velocityChange, MaxForce);
@@ -115,16 +119,6 @@ public class PSC_PlayerController2 : MonoBehaviour
         }
     }
 
-    void Shoot()
-    {
-            soundC.StopSound();
-            soundC.playShoot();
-            Instantiate(Bullet, ShootPoint.position, transform.rotation);
-            Ammo--;
-            //SOB_Bullet controller = Bullet.GetComponent<SOB_Bullet>();
-            //controller.Move = true;
-    }
-
     //private void AnimatorManager()
     //{
     //gestion del animator
@@ -134,15 +128,7 @@ public class PSC_PlayerController2 : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Guard"))
         {
-            if (!Health.Dcount)
-            {
-                Health.Health = 0;
-                Dcount = true;
-                anim.SetTrigger("GameOver");
-                soundC.StopSound();
-                soundC.playGO();
-                Manager.gameover();
-            }
+            Health.Health = 0;
         }
     }
 
@@ -156,6 +142,8 @@ public class PSC_PlayerController2 : MonoBehaviour
     {
         if (Block) return;
         moveInput = context.ReadValue<Vector2>();
+        if (Run) anim.SetBool("Run", true);
+        else anim.SetBool("Run", false);
         if (context.performed)
         {
             anim.SetBool("Move", true);
@@ -164,6 +152,7 @@ public class PSC_PlayerController2 : MonoBehaviour
         }
         else if (context.canceled)
         {
+            anim.SetBool("Run", false);
             anim.SetBool("Move", false);
             //Habria que comprobar si el sonido que se esta haciendo en el manager es el de walk para si lo es que lo detenga
             soundC.StopSound();
@@ -209,23 +198,6 @@ public class PSC_PlayerController2 : MonoBehaviour
             Hide = false;
             Block = true;
             anim.SetTrigger("UnHide");
-        }
-    }
-
-    public void Onshot(InputAction.CallbackContext context)
-    {
-        if (Block) return;
-        if (!context.performed) return;
-
-        if (Ammo <= 0)
-        {
-            Block = true;
-            anim.SetTrigger("NoAmmo");
-        }
-        else
-        {
-            Block = true;
-            anim.SetTrigger("Shoot");
         }
     }
 

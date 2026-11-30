@@ -13,7 +13,7 @@ public class UI_PopUps : MonoBehaviour
     [SerializeField] float framerate;
     [SerializeField] Image image;
     [SerializeField] float duration = 5f;
-    [SerializeField] GameObject player; 
+    [SerializeField] GameObject player;
     private int currentFrame;
     private float timer;
 

@@ -7,35 +7,35 @@ public class PSC_PlayerController1 : MonoBehaviour
     #region General variables
     [Header("Movement")]
     [SerializeField] float Speed = 3f;
+    [SerializeField] float SprintSpeed = 6f;
     [SerializeField] float MaxForce = 1f; //Fuerza de arranque
-    [SerializeField] Vector2 moveInput;
+    Vector2 moveInput;
     [SerializeField] float RotationSpeed = 10f; // Velocidad de rotacion
     [SerializeField] LayerMask InteractLayer; //Capa donde el interactor buscara colisiones
     [SerializeField] EN_IntTags interact = EN_IntTags.Null; //Variable que guarda los tipos de colisiones con las que interactua el interactor
     [SerializeField] float RadioInter = 0.1f; //Radio de busqueda del interactor
+    private float moveSpeed;
     public bool Block; // Bool que bloque el movimiento por completo del jugador
+    private bool Run = false;
+    private bool notwsound;
 
     [Header("mechanics")]
-    public bool HoldRobot = true; //bool que guarda si el jugador lleva el robot
-    public bool WalkRobot; //Bool que guarda si el robot esta en walk
     public EN_IntTags Interact => interact;
     private Collider interactCollider; // Almacena el collider del interactor
 
 
     [Header("Referencias a componentes")]
-    [SerializeField] Transform Interactor; //transform del interactor
-    [SerializeField] GameObject Robot; //el robot que el jugador lleva
-    [SerializeField] Transform Spawn; //transform donde el robot aparecera
+    [SerializeField] private Transform Interactor; //transform del interactor
     [SerializeField] GameObject RobotStand;
-    [SerializeField] GameObject Origin;
-    [SerializeField] GameObject RobotThrow; //El robot que el jugador deja
-    [SerializeField] MAN_Health Health;
-    [SerializeField] MAN_SceneManager Manager;
-    [SerializeField] MAN_Player1SoundController soundC;
-    private bool notwsound;
-    SOB_Robot controller;
-    Rigidbody rb;
-    Animator anim;
+    [SerializeField] private GameObject Robot; //el robot que el jugador lleva
+    private GameObject Origin;
+    private GameObject RobotThrow; //El robot que el jugador deja
+    private MAN_Health Health;
+    private MAN_Player1SoundController soundC;
+    private PSC_PlayerShoot1 shoot;
+    private SOB_Robot controller;
+    private Rigidbody rb;
+    private Animator anim;
 
 
 
@@ -43,6 +43,11 @@ public class PSC_PlayerController1 : MonoBehaviour
 
     private void Awake()
     {
+        Origin = FindFirstObjectByType<LOC_ROrigin>().gameObject;
+        RobotThrow = FindFirstObjectByType<SOB_Robot>().gameObject;
+        Health = FindFirstObjectByType<MAN_Health>();
+        soundC = FindFirstObjectByType<MAN_Player1SoundController>();
+        shoot = GetComponent<PSC_PlayerShoot1>();
         rb = GetComponent<Rigidbody>();
         anim = GetComponent<Animator>();
     }
@@ -89,6 +94,7 @@ public class PSC_PlayerController1 : MonoBehaviour
         if (col.CompareTag("Robot")) return EN_IntTags.Robot;
         if (col.CompareTag("Buttons")) return EN_IntTags.Buttons;
         if (col.CompareTag("Stand")) return EN_IntTags.Stand;
+        if (col.CompareTag("Box")) return EN_IntTags.Box;
         return EN_IntTags.Null;
     }
 
@@ -107,36 +113,15 @@ public class PSC_PlayerController1 : MonoBehaviour
     void Movement()
     {
         if (Block) return;
-
+        if (Run) moveSpeed = SprintSpeed;
+        else moveSpeed = Speed;
         Vector3 currentVelocity = rb.linearVelocity;
-        Vector3 targetVelocity = new Vector3(moveInput.x, 0, moveInput.y) * Speed;
+        Vector3 targetVelocity = new Vector3(moveInput.x, 0, moveInput.y) * moveSpeed;
         Vector3 velocityChange = targetVelocity - currentVelocity;
         velocityChange = new Vector3(velocityChange.x, 0, velocityChange.z);
         velocityChange = Vector3.ClampMagnitude(velocityChange, MaxForce);
         rb.AddForce(velocityChange, ForceMode.VelocityChange);
         Rotate();
-    }
-
-    void Lay()
-    {
-        HoldRobot = false;
-        if (!WalkRobot)
-        {
-            soundC.StopSound();
-            soundC.playLay();
-            Robot.SetActive(false);
-            RobotThrow.transform.SetPositionAndRotation(Spawn.position, transform.rotation);
-            controller.soundenabled = true;
-        }
-        else
-        {
-            soundC.StopSound();
-            soundC.playLay();
-            Robot.SetActive(false);
-            RobotThrow.transform.SetPositionAndRotation(Spawn.position, transform.rotation);
-            controller.Walk = true;
-            controller.soundenabled = true;
-        }
     }
 
     private void Grab()
@@ -147,7 +132,7 @@ public class PSC_PlayerController1 : MonoBehaviour
         RobotStand.SetActive(false);
         RobotThrow.transform.position = Origin.transform.position;
         Robot.SetActive(true);
-        HoldRobot = true;
+        shoot.HoldRobot = true;
         controller.soundenabled = false;
     }
 
@@ -174,15 +159,7 @@ public class PSC_PlayerController1 : MonoBehaviour
         }
         if (collision.gameObject.CompareTag("Guard"))
         {
-            if (!Health.Dcount)
-            {
-                Health.Health = 0;
-                Health.Dcount = true;
-                anim.SetTrigger("GameOver");
-                soundC.StopSound();
-                soundC.playGO();
-                Manager.gameover();
-            }
+            Health.Health = 0;
         }
 }
 
@@ -207,6 +184,8 @@ public class PSC_PlayerController1 : MonoBehaviour
     {
         if (Block) return;
         moveInput = context.ReadValue<Vector2>();
+        if (Run) anim.SetBool("Run", true);
+        else anim.SetBool("Run", false);
         if (context.performed)
         {
             anim.SetBool("Move", true);
@@ -215,6 +194,7 @@ public class PSC_PlayerController1 : MonoBehaviour
         }
         else if (context.canceled)
         {
+            anim.SetBool("Run", false);
             anim.SetBool("Move", false);
             //Habria que comprobar si el sonido que se esta haciendo en el manager es el de walk para si lo es que lo detenga
             soundC.StopSound();
@@ -255,29 +235,13 @@ public class PSC_PlayerController1 : MonoBehaviour
                 anim.SetTrigger("GrabS");
 
             }
-            else if (HoldRobot)
+            else if (shoot.HoldRobot)
             {
                 Block = true;
                 Debug.Log("WalkMode");
-                WalkRobot = !WalkRobot;
+                shoot.WalkRobot = !shoot.WalkRobot;
                 anim.SetTrigger("Change");
             }
-        }
-    }
-
-    public void OnLay(InputAction.CallbackContext context)
-    {
-        if (!context.performed) return;
-
-        if (!HoldRobot)
-        {
-            anim.SetTrigger("NoRobot");
-            Block = true;
-        }
-        else
-        {
-            anim.SetTrigger("Lay");
-            Block = true;
         }
     }
 

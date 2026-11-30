@@ -3,12 +3,16 @@ using UnityEngine.SceneManagement;
 
 public class UI_Menu : MonoBehaviour
 {
-
-    public void Play()
+    private void Awake()
     {
-        Scene Actual = SceneManager.GetActiveScene();
-        int NextIndex = Actual.buildIndex + 1;
-        SceneManager.LoadScene(NextIndex);
+        Cursor.lockState = CursorLockMode.Confined;
+        Cursor.visible = true;
+    }
+
+
+    public void Play(string level)
+    {
+        SceneManager.LoadScene(level);
     }
 
     public void Exit()

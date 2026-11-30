@@ -98,6 +98,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8640468917811170170, guid: 540447893cffb9d4ab2fe2cb48e4d8f6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1197814202799374108}
+    - targetCorrespondingSourceObject: {fileID: -8640468917811170170, guid: 540447893cffb9d4ab2fe2cb48e4d8f6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9066760346591176324}
   m_SourcePrefab: {fileID: 100100000, guid: 540447893cffb9d4ab2fe2cb48e4d8f6, type: 3}
 --- !u!4 &1618929170839693021 stripped
 Transform:
@@ -130,6 +133,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.2, y: 1.5, z: 1.2}
   m_Center: {x: 0, y: 0.14999998, z: 0}
+--- !u!114 &9066760346591176324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1867812634793358768}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae72eaea8f99ffc4f9b525ee20b5050e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LOC_Shelf
 --- !u!4 &8860008981354321829 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7712482275886274195, guid: 540447893cffb9d4ab2fe2cb48e4d8f6, type: 3}

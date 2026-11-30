@@ -7,7 +7,6 @@ public class MAN_Player2SoundController : MonoBehaviour
     [SerializeField] AudioClip Shoot;
     [SerializeField] AudioClip Hide;
     [SerializeField] AudioClip Slide;
-    [SerializeField] AudioClip GameOver;
     private void PlayLooped(AudioClip clip)
     {
         // Si ya está sonando este mismo clip, no hacemos nada (evita reinicios/cortes)
@@ -43,11 +42,4 @@ public class MAN_Player2SoundController : MonoBehaviour
     {
         audiosource.PlayOneShot(Slide);
     }
-
-    public void playGO()
-    {
-        audiosource.PlayOneShot(GameOver);
-    }
-
-
 }

@@ -643,12 +643,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e7d4bb74a6f3d9848a3d5de0ceaa2eed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_Player1SoundController
-  audiosource: {fileID: 0}
   Walk: {fileID: 8300000, guid: b68544c7d2361b440befe9471c61a20f, type: 3}
   Lay: {fileID: 8300000, guid: 8680c67dbe51a4041bdab6b5540f4353, type: 3}
   Push: {fileID: 8300000, guid: 49f73b0a1a4a0a3459cf423f72e0be5f, type: 3}
   Grab: {fileID: 8300000, guid: 2aca465312cfc674e8d861d630ec7ae5, type: 3}
-  GameOver: {fileID: 8300000, guid: 4eafd78c93bed7745bc12442c7fabf70, type: 3}
 --- !u!114 &396125882796904661
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -661,12 +659,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af8b436ba74be3a45ad688c138592ad8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_Player1SoundController
-  audiosource: {fileID: 0}
   Walk: {fileID: 8300000, guid: b68544c7d2361b440befe9471c61a20f, type: 3}
   Shoot: {fileID: 8300000, guid: 4642e8383626baf4780251f76c06ed90, type: 3}
   Hide: {fileID: 8300000, guid: cb2e7fc78aeecd0499f78f089fd68eb1, type: 3}
   Slide: {fileID: 8300000, guid: 131ef13e762e40b4799e737a963fc1e5, type: 3}
-  GameOver: {fileID: 8300000, guid: 4eafd78c93bed7745bc12442c7fabf70, type: 3}
 --- !u!114 &7903869939215457896
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -754,7 +750,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 894fbef4ed023084bb56883135805bad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_CameraSoundController
-  audiosource: {fileID: 0}
   Idle: {fileID: 0}
 --- !u!1 &4360502239669921750
 GameObject:
@@ -2108,14 +2103,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f93abbefee1993a498b0a6a8edcb1f8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_Health
-  Health: 1
-  image: {fileID: 5205720835359110881}
   GOframes:
   - {fileID: 903031463, guid: f27ea4e643f2b63419dd23058c8d6a4e, type: 3}
   - {fileID: 2142277552, guid: f27ea4e643f2b63419dd23058c8d6a4e, type: 3}
   framerate: 1.5
-  GO: {fileID: 7827637102934005504}
   Dcount: 0
+  Health: 1
+  manager: {fileID: 0}
+  image: {fileID: 5205720835359110881}
+  GO: {fileID: 7827637102934005504}
+  timer: 0
 --- !u!114 &4737659241762742687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2128,8 +2125,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e392600b2f2ac9c428a459b51295327b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_SceneManager
-  P1: {fileID: 0}
-  P2: {fileID: 0}
   PauseMenu: {fileID: 6085556583411005869}
   UI: {fileID: 7355396057137726120}
   GameoverCanva: {fileID: 361543566615350392}
