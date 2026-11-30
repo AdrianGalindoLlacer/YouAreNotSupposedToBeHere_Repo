@@ -9,13 +9,14 @@ public class PSC_PlayerController1 : MonoBehaviour
     [SerializeField] float Speed = 3f;
     [SerializeField] float SprintSpeed = 6f;
     [SerializeField] float MaxForce = 1f; //Fuerza de arranque
-    [SerializeField] Vector2 moveInput;
+    Vector2 moveInput;
     [SerializeField] float RotationSpeed = 10f; // Velocidad de rotacion
     [SerializeField] LayerMask InteractLayer; //Capa donde el interactor buscara colisiones
     [SerializeField] EN_IntTags interact = EN_IntTags.Null; //Variable que guarda los tipos de colisiones con las que interactua el interactor
     [SerializeField] float RadioInter = 0.1f; //Radio de busqueda del interactor
+    private float moveSpeed;
     public bool Block; // Bool que bloque el movimiento por completo del jugador
-    private bool Run;
+    private bool Run = false;
     private bool notwsound;
 
     [Header("mechanics")]
@@ -42,7 +43,7 @@ public class PSC_PlayerController1 : MonoBehaviour
 
     private void Awake()
     {
-        Origin = GameObject.Find("SK_RobotScripted");
+        Origin = FindFirstObjectByType<LOC_ROrigin>().gameObject;
         RobotThrow = FindFirstObjectByType<SOB_Robot>().gameObject;
         Health = FindFirstObjectByType<MAN_Health>();
         soundC = FindFirstObjectByType<MAN_Player1SoundController>();
@@ -112,9 +113,10 @@ public class PSC_PlayerController1 : MonoBehaviour
     void Movement()
     {
         if (Block) return;
-
+        if (Run) moveSpeed = SprintSpeed;
+        else moveSpeed = Speed;
         Vector3 currentVelocity = rb.linearVelocity;
-        Vector3 targetVelocity = new Vector3(moveInput.x, 0, moveInput.y) * Speed;
+        Vector3 targetVelocity = new Vector3(moveInput.x, 0, moveInput.y) * moveSpeed;
         Vector3 velocityChange = targetVelocity - currentVelocity;
         velocityChange = new Vector3(velocityChange.x, 0, velocityChange.z);
         velocityChange = Vector3.ClampMagnitude(velocityChange, MaxForce);
@@ -182,10 +184,8 @@ public class PSC_PlayerController1 : MonoBehaviour
     {
         if (Block) return;
         moveInput = context.ReadValue<Vector2>();
-        if (Run)
-        {
-            anim.SetBool("Run", true);
-        }
+        if (Run) anim.SetBool("Run", true);
+        else anim.SetBool("Run", false);
         if (context.performed)
         {
             anim.SetBool("Move", true);

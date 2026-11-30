@@ -7865,6 +7865,7 @@ GameObject:
   - component: {fileID: 812977940049450081}
   - component: {fileID: 2134392228795940705}
   - component: {fileID: 4144524522488026901}
+  - component: {fileID: 6212987161892168257}
   m_Layer: 0
   m_Name: SK_Player 1
   m_TagString: Player
@@ -7927,6 +7928,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PSC_PlayerController1
   Speed: 3
+  SprintSpeed: 6
   MaxForce: 1
   moveInput: {x: 0, y: 0}
   RotationSpeed: 60
@@ -7936,17 +7938,9 @@ MonoBehaviour:
   interact: 0
   RadioInter: 0.75
   Block: 0
-  HoldRobot: 1
-  WalkRobot: 0
   Interactor: {fileID: 632774341574101200}
-  Robot: {fileID: 2883775420042687599}
-  Spawn: {fileID: 7575771168562825537}
   RobotStand: {fileID: 0}
-  Origin: {fileID: 0}
-  RobotThrow: {fileID: 0}
-  Health: {fileID: 0}
-  Manager: {fileID: 0}
-  soundC: {fileID: 0}
+  Robot: {fileID: 2883775420042687599}
 --- !u!114 &1841244806238270065
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7959,7 +7953,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 826ed62b95883bc4b8aeef71f3f84b63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI_P1
-  Controller: {fileID: 8279699840870756063}
   Frame: {fileID: 0}
   RobotSprite: {fileID: 21300000, guid: 6e11050a14d067d45b10d2e4d94af074, type: 3}
   RobotWalk:
@@ -8236,6 +8229,22 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &6212987161892168257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6408089989045516561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d70b495573fbbda4f8ff15e6ad0a24db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PSC_PlayerShoot1
+  HoldRobot: 1
+  WalkRobot: 0
+  Robot: {fileID: 2883775420042687599}
+  Spawn: {fileID: 5875947957964347432}
 --- !u!1 &6455305381609848661
 GameObject:
   m_ObjectHideFlags: 0

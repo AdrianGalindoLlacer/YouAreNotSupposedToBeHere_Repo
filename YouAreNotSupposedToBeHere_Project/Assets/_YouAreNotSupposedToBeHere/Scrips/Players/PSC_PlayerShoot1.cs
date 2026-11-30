@@ -12,12 +12,12 @@ public class PSC_PlayerShoot1 : MonoBehaviour
 
     [Header("Robot")]
     [SerializeField] GameObject Robot; //el robot que el jugador lleva
-    [SerializeField] private GameObject Spawn; //transform donde el robot aparecera
+    [SerializeField] GameObject Spawn; //transform donde el robot aparecera
     private GameObject RobotThrow; //El robot que el jugador deja
     private SOB_Robot controller;
 
     [Header("Miscelaneos")]
-    MAN_Player1SoundController soundC;
+    private MAN_Player1SoundController soundC;
     private Animator anim;
 
 

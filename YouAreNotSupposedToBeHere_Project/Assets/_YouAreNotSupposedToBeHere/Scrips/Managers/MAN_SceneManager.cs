@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -14,8 +15,8 @@ public class MAN_SceneManager : MonoBehaviour
     private string exit = "SCE_Menu";
 
     [Header("Referencias Players")]
-    private GameObject P1;
-    private GameObject P2;
+    private GameObject Player1;
+    private GameObject Player2;
     private PSC_PlayerController1 P1Controller;
     private PSC_PlayerController2 P2Controller;
     private PSC_PlayerShoot1 P1Shoot;
@@ -29,16 +30,37 @@ public class MAN_SceneManager : MonoBehaviour
     private float GOduration = 0f;
     private int count;
 
+    [Header("Restart")]
+    [SerializeField] GameObject RestartButton;
+    [SerializeField] int SIP = 0;
+    private int currentSIP = 0;
+
     private void Awake()
     {
-        P1 = GameObject.Find("SK_Player1");
-        P2 = GameObject.Find("SK_Player2");
-        P1Controller = P1.GetComponent<PSC_PlayerController1>();
-        P2Controller = P2.GetComponent<PSC_PlayerController2>();
-        P1Shoot = P1.GetComponent<PSC_PlayerShoot1>();
-        P2Shoot = P2.GetComponent<PSC_PlayerShoot2>();
+        currentSIP = SIP;
+        Player1 = FindFirstObjectByType<PSC_PlayerController1>().gameObject;
+        Player2 = FindFirstObjectByType<PSC_PlayerController2>().gameObject;
+        P1Controller = Player1.GetComponent<PSC_PlayerController1>();
+        P2Controller = Player2.GetComponent<PSC_PlayerController2>();
+        P1Shoot = Player1.GetComponent<PSC_PlayerShoot1>();
+        P2Shoot = Player2.GetComponent<PSC_PlayerShoot2>();
     }
 
+    private void Update()
+    {
+        if (currentSIP > P2Shoot.Ammo)
+        {
+            RestartButton.SetActive(false);
+            Cursor.lockState = CursorLockMode.Confined;
+            Cursor.visible = true;
+        }
+        else
+        {
+            RestartButton.SetActive(true);
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+        }
+    }
 
     public void Restart()
     {

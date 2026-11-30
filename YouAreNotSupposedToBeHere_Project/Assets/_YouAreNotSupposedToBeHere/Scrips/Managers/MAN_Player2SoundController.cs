@@ -2,17 +2,11 @@ using UnityEngine;
 
 public class MAN_Player2SoundController : MonoBehaviour
 {
-    AudioSource audiosource;
+    [SerializeField] AudioSource audiosource;
     [SerializeField] AudioClip Walk;
     [SerializeField] AudioClip Shoot;
     [SerializeField] AudioClip Hide;
     [SerializeField] AudioClip Slide;
-
-    private void Awake()
-    {
-        audiosource = GameObject.Find("SK_Player2").GetComponent<AudioSource>();
-
-    }
     private void PlayLooped(AudioClip clip)
     {
         // Si ya está sonando este mismo clip, no hacemos nada (evita reinicios/cortes)

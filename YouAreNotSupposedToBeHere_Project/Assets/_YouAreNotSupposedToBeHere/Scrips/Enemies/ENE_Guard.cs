@@ -1,4 +1,5 @@
 using UnityEngine;
+using static UnityEngine.UI.Image;
 
 public class ENE_Guard : MonoBehaviour
 {
@@ -20,8 +21,8 @@ public class ENE_Guard : MonoBehaviour
 
     [Header("References")]
     [SerializeField] GameObject RobotHold; // Variable que guarda el objeto del robot en su mano
-    [SerializeField] GameObject RobotTarget; // Variable que guarda el robot al que busca cuando se active chase
-    [SerializeField] GameObject RobotStand; // Variable que guarda el stand en el que dejara el muñeco
+    GameObject RobotTarget; // Variable que guarda el robot al que busca cuando se active chase
+    GameObject RobotStand; // Variable que guarda el stand en el que dejara el muñeco
     [SerializeField] GameObject StandRobot; //Variable que guarda el objeto del robot en el stand
     [SerializeField] GameObject Vision; // Variable que guarda su rango de "daño"
     GameObject ROrigin;
@@ -30,8 +31,10 @@ public class ENE_Guard : MonoBehaviour
 
     private void Awake()
     {
-
-        GOrigin = GameObject.Find("SK_Guard");
+        RobotStand = FindFirstObjectByType<LOC_Shelf>().gameObject;
+        //StandRobot = RobotStand;
+        ROrigin = FindFirstObjectByType<LOC_ROrigin>().gameObject;
+        RobotTarget = FindFirstObjectByType<SOB_Robot>().gameObject;
         anim = GetComponent<Animator>();
         Target = RobotTarget.GetComponent<SOB_Robot>();
         patrolstate = patrol;

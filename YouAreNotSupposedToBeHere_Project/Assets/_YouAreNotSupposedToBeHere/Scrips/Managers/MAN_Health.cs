@@ -26,13 +26,12 @@ public class MAN_Health : MonoBehaviour
 
     private void Awake()
     {
-        Player1 = GameObject.Find("SK_Player1");
-        Player2 = GameObject.Find("SK_Player2");
+        Player1 = FindFirstObjectByType<PSC_PlayerController1>().gameObject;
+        Player2 = FindFirstObjectByType<PSC_PlayerController2>().gameObject;
         P1 = Player1.GetComponent<PSC_PlayerController1>();
         P2 = Player2.GetComponent<PSC_PlayerController2>();
         anim1 = Player1.GetComponent<Animator>();
         anim2 = Player2.GetComponent<Animator>();
-
         manager = GetComponent<MAN_SceneManager>();
     }
 

@@ -4417,6 +4417,7 @@ GameObject:
   - component: {fileID: 6385796533448504448}
   - component: {fileID: 3795814394392951681}
   - component: {fileID: 930822352126815894}
+  - component: {fileID: 7238953992947412691}
   m_Layer: 0
   m_Name: SK_Player 2
   m_TagString: Player
@@ -4575,7 +4576,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af6f7ffe66b08e64fa5e535b68beff25, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI_P2
-  Controller: {fileID: 8509875713934063473}
   Bullets: {fileID: 0}
   BulletSprite: {fileID: 0}
   HideSprite: {fileID: 9181419542700591163}
@@ -4592,8 +4592,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PSC_PlayerController2
   Speed: 4
+  SprintSpeed: 6
   MaxForce: 1
-  moveInput: {x: 0, y: 0}
   RotationSpeed: 60
   InteractLayer:
     serializedVersion: 2
@@ -4601,15 +4601,9 @@ MonoBehaviour:
   interact: 0
   RadioInter: 0.5
   Block: 0
-  Ammo: 0
   CanShoot: 0
   Hide: 0
   Interactor: {fileID: 6712741509530878820}
-  ShootPoint: {fileID: 7225258382618685559}
-  Bullet: {fileID: 0}
-  Health: {fileID: 0}
-  Manager: {fileID: 0}
-  soundC: {fileID: 0}
 --- !u!114 &95330619089622525
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4783,6 +4777,20 @@ MonoBehaviour:
   m_DefaultActionMap: Player2Inputs
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &7238953992947412691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4451796648525863602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbc2e2eab616af14f960bb6236a88533, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PSC_PlayerShoot2
+  Ammo: 3
+  ShootPoint: {fileID: 7225258382618685559}
 --- !u!1 &4526896127038271189
 GameObject:
   m_ObjectHideFlags: 0

@@ -4,7 +4,8 @@ using UnityEngine.UI;
 
 public class UI_P1 : MonoBehaviour
 {
-    PSC_PlayerShoot1 Controller;
+    private PSC_PlayerShoot1 PShoot;
+    private PSC_PlayerController1 PControl;
     [SerializeField] Image Frame;
     [SerializeField] Sprite RobotSprite;
     [SerializeField] Sprite[] RobotWalk;
@@ -14,23 +15,24 @@ public class UI_P1 : MonoBehaviour
 
     private void Awake()
     {
-        Controller = GetComponent<PSC_PlayerShoot1>();
+        PShoot = GetComponent<PSC_PlayerShoot1>();
+        PControl = GetComponent<PSC_PlayerController1>();
     }
 
 
     private void Update()
     {
-        if (!Controller.HoldRobot)
+        if (!PShoot.HoldRobot)
             Frame.color = Color.gray;
         else
         {
             Frame.color = Color.white;
         }
-        if (!Controller.WalkRobot)
+        if (!PShoot.WalkRobot)
         {
             Frame.sprite = RobotSprite;
         }
-        if (Controller.WalkRobot)
+        if (PShoot.WalkRobot)
         {
             timer += Time.deltaTime;
             float frameDuration = 1f / framerate;
