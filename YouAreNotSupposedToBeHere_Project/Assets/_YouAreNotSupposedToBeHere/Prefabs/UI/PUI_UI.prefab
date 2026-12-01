@@ -602,6 +602,7 @@ GameObject:
   - component: {fileID: 2901544147094343201}
   - component: {fileID: 450525680118689016}
   - component: {fileID: 1211745584681962875}
+  - component: {fileID: 6298225170524454619}
   - component: {fileID: 3791557402819687989}
   m_Layer: 5
   m_Name: SoundManager
@@ -643,6 +644,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e7d4bb74a6f3d9848a3d5de0ceaa2eed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_Player1SoundController
+  audiosource: {fileID: 0}
   Walk: {fileID: 8300000, guid: b68544c7d2361b440befe9471c61a20f, type: 3}
   Lay: {fileID: 8300000, guid: 8680c67dbe51a4041bdab6b5540f4353, type: 3}
   Push: {fileID: 8300000, guid: 49f73b0a1a4a0a3459cf423f72e0be5f, type: 3}
@@ -659,6 +661,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af8b436ba74be3a45ad688c138592ad8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_Player1SoundController
+  audiosource: {fileID: 0}
   Walk: {fileID: 8300000, guid: b68544c7d2361b440befe9471c61a20f, type: 3}
   Shoot: {fileID: 8300000, guid: 4642e8383626baf4780251f76c06ed90, type: 3}
   Hide: {fileID: 8300000, guid: cb2e7fc78aeecd0499f78f089fd68eb1, type: 3}
@@ -738,6 +741,20 @@ MonoBehaviour:
   Walk: {fileID: 8300000, guid: b68544c7d2361b440befe9471c61a20f, type: 3}
   Lay: {fileID: 8300000, guid: 8680c67dbe51a4041bdab6b5540f4353, type: 3}
   Grab: {fileID: 8300000, guid: 2aca465312cfc674e8d861d630ec7ae5, type: 3}
+--- !u!114 &6298225170524454619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3915945090328641280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2743cd62520dd045b25321cea98bd4c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MAN_SoundController
+  audiosource: {fileID: 461356015075971599}
+  GameOver: {fileID: 8300000, guid: 4eafd78c93bed7745bc12442c7fabf70, type: 3}
 --- !u!114 &3791557402819687989
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -750,6 +767,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 894fbef4ed023084bb56883135805bad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_CameraSoundController
+  audiosource: {fileID: 0}
   Idle: {fileID: 0}
 --- !u!1 &4360502239669921750
 GameObject:
@@ -2109,10 +2127,11 @@ MonoBehaviour:
   framerate: 1.5
   Dcount: 0
   Health: 1
-  manager: {fileID: 0}
+  manager: {fileID: 4737659241762742687}
   image: {fileID: 5205720835359110881}
   GO: {fileID: 7827637102934005504}
   timer: 0
+  soundC: {fileID: 0}
 --- !u!114 &4737659241762742687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2130,6 +2149,8 @@ MonoBehaviour:
   GameoverCanva: {fileID: 361543566615350392}
   GameFadeIn: 1
   GameOverDuration: 2
+  RestartButton: {fileID: 0}
+  SIP: 0
 --- !u!1 &7355396057137726120
 GameObject:
   m_ObjectHideFlags: 0

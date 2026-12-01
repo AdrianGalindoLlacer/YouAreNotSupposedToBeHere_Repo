@@ -9,31 +9,66 @@ using static UnityEditor.Experimental.GraphView.GraphView;
 public class MAN_SceneManager : MonoBehaviour
 {
     [Header("Pause")]
+    [Tooltip("Referencia al objeto del menú de pausa que se activa al pausar el juego.")]
     [SerializeField] GameObject PauseMenu;
+
+    [Tooltip("Referencia a la interfaz principal del juego que se oculta al pausar.")]
     [SerializeField] GameObject UI;
+
+    [Tooltip("Indica si el juego se encuentra actualmente pausado.")]
     private bool Paused = false;
+
+    [Tooltip("Nombre de la escena del menú principal a la que se accede al salir.")]
     private string exit = "SCE_Menu";
 
     [Header("Referencias Players")]
+    [Tooltip("Referencia al GameObject del jugador 1.")]
     private GameObject Player1;
+
+    [Tooltip("Referencia al GameObject del jugador 2.")]
     private GameObject Player2;
+
+    [Tooltip("Referencia al componente de control del jugador 1.")]
     private PSC_PlayerController1 P1Controller;
+
+    [Tooltip("Referencia al componente de control del jugador 2.")]
     private PSC_PlayerController2 P2Controller;
+
+    [Tooltip("Referencia al componente de disparo del jugador 1.")]
     private PSC_PlayerShoot1 P1Shoot;
+
+    [Tooltip("Referencia al componente de disparo del jugador 2.")]
     private PSC_PlayerShoot2 P2Shoot;
 
     [Header("GameOver")]
+    [Tooltip("CanvasGroup encargado de controlar la visibilidad y la interacción de la pantalla de Game Over.")]
     [SerializeField] CanvasGroup GameoverCanva;
+
+    [Tooltip("Tiempo que tarda la pantalla de Game Over en aparecer completamente mediante el fundido.")]
     [SerializeField] float GameFadeIn = 1f;
+
+    [Tooltip("Tiempo que permanece visible la pantalla de Game Over antes de reiniciar la escena.")]
     [SerializeField] float GameOverDuration = 1f;
+
+    [Tooltip("Contador del tiempo transcurrido durante el fundido de entrada de Game Over.")]
     private float GOtime = 0f;
+
+    [Tooltip("Contador del tiempo que permanece activa la pantalla de Game Over.")]
     private float GOduration = 0f;
+
+    [Tooltip("Cuenta el número de jugadores que han entrado en la zona de finalización.")]
     private int count;
 
     [Header("Restart")]
+    [Tooltip("Referencia al botón que permite reiniciar la partida.")]
     [SerializeField] GameObject RestartButton;
+
+    [Tooltip("Cantidad de munición necesaria para permitir el reinicio de la partida.")]
     [SerializeField] int SIP = 0;
+
+    [Tooltip("Copia del valor SIP utilizada para comprobar si se cumplen las condiciones para mostrar el botón de reinicio.")]
     private int currentSIP = 0;
+
 
     private void Awake()
     {
