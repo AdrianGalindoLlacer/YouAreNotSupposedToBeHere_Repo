@@ -43,10 +43,10 @@ MonoBehaviour:
   active: 0
   shadows:
     m_OverrideState: 1
-    m_Value: {x: 0.90162414, y: 0.9379001, z: 1, w: 0}
+    m_Value: {x: 1, y: 0.3657149, z: 0.9735604, w: 0}
   midtones:
     m_OverrideState: 1
-    m_Value: {x: 1, y: 0.91371864, z: 0.9137184, w: 0}
+    m_Value: {x: 1, y: 0.67759717, z: 0.74402535, w: 0}
   highlights:
     m_OverrideState: 0
     m_Value: {x: 1, y: 1, z: 1, w: 0}
@@ -141,7 +141,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a074ec59f6e910b4e8c49f57e56cf95a, type: 3}
   m_Name: VolumetricFogVolumeComponent
   m_EditorClassIdentifier: com.cqf.urpvolumetricfog.runtime::VolumetricFogVolumeComponent
-  active: 1
+  active: 0
   distance:
     m_OverrideState: 0
     m_Value: 48
