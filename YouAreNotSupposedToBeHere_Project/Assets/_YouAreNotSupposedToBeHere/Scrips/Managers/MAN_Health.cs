@@ -75,8 +75,8 @@ public class MAN_Health : MonoBehaviour
             {
                 Dcount = true;
                 anim1.SetTrigger("GameOver");
-                anim2.SetTrigger("GameOver");
                 soundC.playGO();
+                anim2.SetTrigger("GameOver");
                 manager.gameover();
             }
             timer += Time.deltaTime;

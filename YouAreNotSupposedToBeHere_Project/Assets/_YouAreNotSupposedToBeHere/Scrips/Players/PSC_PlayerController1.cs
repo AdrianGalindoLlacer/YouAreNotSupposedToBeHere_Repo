@@ -60,11 +60,6 @@ public class PSC_PlayerController1 : MonoBehaviour
 
     private void Update()
     {
-        if (Health.Health <= 0 && !Health.Dcount)
-        {
-            anim.SetTrigger("GameOver");
-            Health.Dcount = true;
-        }
         Transform origen = Interactor != null ? Interactor : transform;
 
         Collider[] collisions = Physics.OverlapSphere(origen.position, RadioInter, InteractLayer);

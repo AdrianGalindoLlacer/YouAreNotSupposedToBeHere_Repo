@@ -126,10 +126,15 @@ public class MAN_SceneManager : MonoBehaviour
 
     public void gameover()
     {
-        P1Controller.Block = false;
-        P2Controller.Block = false;
+        P1Controller.Block = true;
+        P2Controller.Block = true;
+
         P1Controller.enabled = false;
         P2Controller.enabled = false;
+
+        P1Shoot.enabled = false;
+        P2Shoot.enabled = false;
+
         StartCoroutine(GameOverFade());
     }
 
