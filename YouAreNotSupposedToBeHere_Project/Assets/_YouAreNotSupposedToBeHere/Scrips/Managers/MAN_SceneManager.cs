@@ -59,42 +59,15 @@ public class MAN_SceneManager : MonoBehaviour
     [Tooltip("Cuenta el número de jugadores que han entrado en la zona de finalización.")]
     private int count;
 
-    [Header("Restart")]
-    [Tooltip("Referencia al botón que permite reiniciar la partida.")]
-    [SerializeField] GameObject RestartButton;
-
-    [Tooltip("Cantidad de munición necesaria para permitir el reinicio de la partida.")]
-    [SerializeField] int SIP = 0;
-
-    [Tooltip("Copia del valor SIP utilizada para comprobar si se cumplen las condiciones para mostrar el botón de reinicio.")]
-    private int currentSIP = 0;
-
 
     private void Awake()
     {
-        currentSIP = SIP;
         Player1 = FindFirstObjectByType<PSC_PlayerController1>().gameObject;
         Player2 = FindFirstObjectByType<PSC_PlayerController2>().gameObject;
         P1Controller = Player1.GetComponent<PSC_PlayerController1>();
         P2Controller = Player2.GetComponent<PSC_PlayerController2>();
         P1Shoot = Player1.GetComponent<PSC_PlayerShoot1>();
         P2Shoot = Player2.GetComponent<PSC_PlayerShoot2>();
-    }
-
-    private void Update()
-    {
-        if (currentSIP > P2Shoot.Ammo)
-        {
-            RestartButton.SetActive(false);
-            Cursor.lockState = CursorLockMode.Confined;
-            Cursor.visible = true;
-        }
-        else
-        {
-            RestartButton.SetActive(true);
-            Cursor.lockState = CursorLockMode.Locked;
-            Cursor.visible = false;
-        }
     }
 
     public void Restart()

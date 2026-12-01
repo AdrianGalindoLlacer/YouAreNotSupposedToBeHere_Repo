@@ -11,7 +11,7 @@ public class MAN_Health : MonoBehaviour
     [SerializeField] float framerate;
 
     [Tooltip("Indica si el proceso de Game Over ya se ha iniciado para evitar que se ejecute varias veces.")]
-    public bool Dcount = false;
+    private bool Dcount = false;
 
     [Tooltip("Cantidad de vida actual del equipo. Cuando llega a cero o menos, se activa el Game Over.")]
     public float Health = 1f;
