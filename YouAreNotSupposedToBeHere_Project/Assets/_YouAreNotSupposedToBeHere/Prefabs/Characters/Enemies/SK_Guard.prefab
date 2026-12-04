@@ -839,11 +839,11 @@ RectTransform:
   m_GameObject: {fileID: 4951486132124092106}
   m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.99999976, y: 1, z: 0.99999976}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7789910141851345477}
-  m_Father: {fileID: 588311659026352224}
+  m_Father: {fileID: 730029387157204189}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -1044,7 +1044,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 186419410736461672}
   - {fileID: 730029387157204189}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
@@ -3970,6 +3969,9 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 98e96ba433d1d504dbfec12193f40964, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 186419410736461672}
     - targetCorrespondingSourceObject: {fileID: 8397270516352263895, guid: 98e96ba433d1d504dbfec12193f40964, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6925459288274909519}
@@ -4016,7 +4018,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb82c6d1814d48f41831150158cde3ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ENE_Guard
-  soundC: {fileID: 0}
   soundenabled: 0
   speed: 4
   Rotate: 200
