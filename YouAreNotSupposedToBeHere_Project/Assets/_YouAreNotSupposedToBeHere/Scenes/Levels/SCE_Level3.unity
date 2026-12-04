@@ -733,17 +733,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.3000002, y: 2, z: 2}
   m_Center: {x: 0.15, y: 1, z: -1}
---- !u!114 &125591018 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7827637102934005504, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
-  m_PrefabInstance: {fileID: 1069437676}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &132267580
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22483,14 +22472,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6123701162043784709, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
-      propertyPath: GO
-      value: 
-      objectReference: {fileID: 125591018}
-    - target: {fileID: 6123701162043784709, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
-      propertyPath: framerate
-      value: 1.5
-      objectReference: {fileID: 0}
     - target: {fileID: 6816962958779355842, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
       propertyPath: m_Size.x
       value: 10
@@ -22532,8 +22513,20 @@ PrefabInstance:
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 7939426819749371384, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7939426819749371384, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7939426819749371384, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 7939426819749371384, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 920.00006
+      value: 820.00006
       objectReference: {fileID: 0}
     - target: {fileID: 7939426819749371384, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
       propertyPath: m_AnchoredPosition.y
