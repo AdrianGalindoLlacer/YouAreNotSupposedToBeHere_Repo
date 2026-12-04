@@ -55,9 +55,6 @@ public class MAN_SceneManager : MonoBehaviour
     [Tooltip("Contador del tiempo que permanece activa la pantalla de Game Over.")]
     private float GOduration = 0f;
 
-    [Tooltip("Cuenta el número de jugadores que han entrado en la zona de finalización.")]
-    private int count;
-
 
     private void Awake()
     {
@@ -145,30 +142,6 @@ public class MAN_SceneManager : MonoBehaviour
     public void Exit()
     {
         SceneManager.LoadScene(exit);
-    }
-
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.gameObject.CompareTag("Player"))
-        {
-            count++;
-            if (count == 2 && P1Shoot.HoldRobot)
-            {
-                NextScene();
-            }
-        }
-    }
-
-    private void OnTriggerExit(Collider other)
-    {
-        if (other.gameObject.CompareTag("Player"))
-        {
-            count--;
-            if(count <= 0)
-            {
-                count = 0;
-            }
-        }
     }
     #region Input Methods
     public void OnPause(InputAction.CallbackContext context)
