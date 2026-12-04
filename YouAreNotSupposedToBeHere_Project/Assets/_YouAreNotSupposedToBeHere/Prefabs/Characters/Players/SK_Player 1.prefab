@@ -7930,7 +7930,6 @@ MonoBehaviour:
   Speed: 3
   SprintSpeed: 6
   MaxForce: 1
-  moveInput: {x: 0, y: 0}
   RotationSpeed: 60
   InteractLayer:
     serializedVersion: 2
@@ -8002,8 +8001,8 @@ MonoBehaviour:
     m_ActionName: 'Player1Inputs/Movement[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8279699840870756063}
-        m_TargetAssemblyTypeName: PSC_PlayerController1, Assembly-CSharp
+      - m_Target: {fileID: 6212987161892168257}
+        m_TargetAssemblyTypeName: PSC_PlayerShoot1, Assembly-CSharp
         m_MethodName: OnLay
         m_Mode: 0
         m_Arguments:
@@ -8034,7 +8033,7 @@ MonoBehaviour:
     m_ActionName: 'Player1Inputs/Interact[/Keyboard/e]'
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 6408089989045516561}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: 
         m_MethodName: 
         m_Mode: 1
@@ -8064,6 +8063,22 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 0b6b7da4-7cd3-41b5-8424-32ce4b2075fe
     m_ActionName: 'Player2Inputs/Toy[/Keyboard/enter]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 11e23850-6ce8-4609-80d6-6a1e854431ad
+    m_ActionName: Player1Inputs/Rotate
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: bc7b7f51-50a1-4176-ab0b-b3aba8b93a92
+    m_ActionName: Player1Inputs/Run
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 3bcf3ee3-134e-40ba-a546-e543f24c1360
+    m_ActionName: Player2Inputs/rotate
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 282117cc-9b0d-4550-a14a-1830eeaa6c98
+    m_ActionName: Player2Inputs/Run
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player1Inputs
