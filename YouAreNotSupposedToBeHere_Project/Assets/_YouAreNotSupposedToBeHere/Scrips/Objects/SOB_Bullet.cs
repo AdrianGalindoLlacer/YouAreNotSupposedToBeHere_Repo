@@ -8,7 +8,8 @@ public class SOB_Bullet : MonoBehaviour
     private MAN_SceneManager Manager;
     private MAN_RestartOption points;
     public bool Move = false;
-    public ImpactBurstQuad impactRobot;
+    //public ImpactBurstQuad impactRobot;
+    //public GameObject impactButton;
 
     private void Awake()
     {
@@ -36,13 +37,13 @@ public class SOB_Bullet : MonoBehaviour
         {
             soundC.playImpact();
             gameObject.SetActive(false);
-            
+            //Instantiate(impactButton, transform.position + Vector3.up, Quaternion.identity);
         }
         if (other.gameObject.CompareTag("Robot"))
         {
             soundC.playImpact();
             gameObject.SetActive(false);
-            Instantiate(impactRobot, transform.position + Vector3.up, Quaternion.identity);
+            //Instantiate(impactRobot, transform.position + Vector3.up, Quaternion.identity);
 
         }
         if (other.gameObject.CompareTag("Guard"))
