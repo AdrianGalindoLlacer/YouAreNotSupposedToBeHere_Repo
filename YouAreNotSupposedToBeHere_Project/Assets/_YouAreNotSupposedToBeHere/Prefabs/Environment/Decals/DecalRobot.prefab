@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &4454816169347010360
+--- !u!1 &7981420634528652630
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,37 +8,37 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 24586528430881978}
-  - component: {fileID: 1542020722188363702}
+  - component: {fileID: 9112789381045004296}
+  - component: {fileID: 7029410933132405322}
   m_Layer: 0
   m_Name: DecalRobot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
---- !u!4 &24586528430881978
+--- !u!4 &9112789381045004296
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4454816169347010360}
+  m_GameObject: {fileID: 7981420634528652630}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.70710576, z: -0, w: 0.70710784}
-  m_LocalPosition: {x: 7.11, y: 0.42, z: 0.71}
-  m_LocalScale: {x: 1.16, y: 1.16, z: 1.16}
+  m_LocalRotation: {x: -0, y: 0.0000052601094, z: -0, w: -1}
+  m_LocalPosition: {x: -6.662, y: 0.582, z: 12.990023}
+  m_LocalScale: {x: 1.5164967, y: 1.5164967, z: 1.5164967}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!114 &1542020722188363702
+  m_LocalEulerAnglesHint: {x: 0, y: 359.999, z: 0}
+--- !u!114 &7029410933132405322
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4454816169347010360}
+  m_GameObject: {fileID: 7981420634528652630}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0777d029ed3dffa4692f417d4aba19ca, type: 3}
@@ -49,14 +49,14 @@ MonoBehaviour:
   m_FadeScale: 0.9
   m_StartAngleFade: 180
   m_EndAngleFade: 180
-  m_UVScale: {x: 0.49951798, y: 0.4107598}
-  m_UVBias: {x: 0, y: 0.5892402}
+  m_UVScale: {x: 0.45500395, y: 0.53286225}
+  m_UVBias: {x: -0.00071659836, y: 0.056575313}
   m_RenderingLayerMask:
     serializedVersion: 0
     m_Bits: 1
   m_ScaleMode: 1
-  m_Offset: {x: -0.500965, y: 0.71725637, z: 0.5}
-  m_Size: {x: 1, y: 1, z: 1}
+  m_Offset: {x: 0.023024976, y: -0.273911, z: 0.5000005}
+  m_Size: {x: 1.1182622, y: 1.2972597, z: 1}
   m_FadeFactor: 1
   version: 1
   m_DecalLayerMask: 1
