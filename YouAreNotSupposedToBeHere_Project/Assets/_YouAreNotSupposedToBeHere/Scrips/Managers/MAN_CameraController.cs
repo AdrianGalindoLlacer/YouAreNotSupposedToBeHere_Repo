@@ -18,7 +18,7 @@ public class MAN_CameraController : MonoBehaviour
     {
         currentRotation += rotation * speed * Time.deltaTime;
 
-        currentRotation = Mathf.Clamp(currentRotation, -90f, 90f);
+        currentRotation = Mathf.Clamp(currentRotation, 0f, 180f);
 
         transform.localRotation = Quaternion.Euler(transform.localEulerAngles.x, currentRotation, transform.localEulerAngles.x);
     }

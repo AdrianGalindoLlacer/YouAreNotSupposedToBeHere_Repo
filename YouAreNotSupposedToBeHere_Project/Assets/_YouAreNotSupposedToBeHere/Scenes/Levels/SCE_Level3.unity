@@ -16275,6 +16275,23 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 693055951}
   m_Mesh: {fileID: 1690117694021424457, guid: 8062d958a18774e4db6883e7987d239b, type: 3}
+--- !u!1 &719493842 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3258578980361102946, guid: 1cb708ab494ceff4bb09282903d52185, type: 3}
+  m_PrefabInstance: {fileID: 1306091804752604931}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &719493843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 719493842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fff0e71a81170384c889353197ca98bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI_LookCamera
 --- !u!4 &726928155 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 8062d958a18774e4db6883e7987d239b, type: 3}
@@ -22556,6 +22573,7 @@ PrefabInstance:
     m_RemovedGameObjects:
     - {fileID: 5416919840148647918, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
     - {fileID: 620203127419242633, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+    - {fileID: 2998338616215325140, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
@@ -55860,7 +55878,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3258578980361102946, guid: 1cb708ab494ceff4bb09282903d52185, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 719493843}
   m_SourcePrefab: {fileID: 100100000, guid: 1cb708ab494ceff4bb09282903d52185, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

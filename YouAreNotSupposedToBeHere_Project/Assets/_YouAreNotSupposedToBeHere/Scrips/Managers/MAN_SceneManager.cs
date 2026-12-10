@@ -54,6 +54,7 @@ public class MAN_SceneManager : MonoBehaviour
 
     [Tooltip("Contador del tiempo que permanece activa la pantalla de Game Over.")]
     private float GOduration = 0f;
+    private int currentlevel;
 
 
     private void Awake()
@@ -76,6 +77,7 @@ public class MAN_SceneManager : MonoBehaviour
     }
     public void NextScene()
     {
+        MAN_LevelProgress.UnlockLevel(currentlevel + 1);
         Scene Actual = SceneManager.GetActiveScene();
         int NextIndex = Actual.buildIndex + 1;
         SceneManager.LoadScene(NextIndex);

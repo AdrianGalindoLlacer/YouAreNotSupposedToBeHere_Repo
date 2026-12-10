@@ -22,6 +22,8 @@ public class PSC_PlayerController1 : MonoBehaviour
     [Header("mechanics")]
     public EN_IntTags Interact => interact;
     private Collider interactCollider; // Almacena el collider del interactor
+    [SerializeField] Collider normalCollider;
+    [SerializeField] Collider BoxCollider;
 
 
     [Header("Referencias a componentes")]
