@@ -24,12 +24,14 @@ public class PSC_PlayerController1 : MonoBehaviour
     private Collider interactCollider; // Almacena el collider del interactor
     [SerializeField] Collider normalCollider;
     [SerializeField] Collider BoxCollider;
+    private bool GBox;
 
 
     [Header("Referencias a componentes")]
     [SerializeField] private Transform Interactor; //transform del interactor
     [SerializeField] GameObject RobotStand;
     [SerializeField] private GameObject Robot; //el robot que el jugador lleva
+    private GameObject box;
     private GameObject Origin;
     private GameObject RobotThrow; //El robot que el jugador deja
     private MAN_Health Health;
