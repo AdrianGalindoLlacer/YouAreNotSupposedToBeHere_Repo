@@ -22,6 +22,8 @@ public class PSC_PlayerController1 : MonoBehaviour
     [Header("mechanics")]
     public EN_IntTags Interact => interact;
     private Collider interactCollider; // Almacena el collider del interactor
+    [SerializeField] Collider normalCollider;
+    [SerializeField] Collider BoxCollider;
 
 
     [Header("Referencias a componentes")]
@@ -60,11 +62,6 @@ public class PSC_PlayerController1 : MonoBehaviour
 
     private void Update()
     {
-        if (Health.Health <= 0 && !Health.Dcount)
-        {
-            anim.SetTrigger("GameOver");
-            Health.Dcount = true;
-        }
         Transform origen = Interactor != null ? Interactor : transform;
 
         Collider[] collisions = Physics.OverlapSphere(origen.position, RadioInter, InteractLayer);

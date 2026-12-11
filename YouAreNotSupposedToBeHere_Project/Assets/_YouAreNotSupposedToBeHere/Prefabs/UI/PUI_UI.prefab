@@ -237,14 +237,14 @@ RectTransform:
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 4504989157426218141}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1820, y: 980}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4887363680591831687
 CanvasRenderer:
@@ -602,6 +602,7 @@ GameObject:
   - component: {fileID: 2901544147094343201}
   - component: {fileID: 450525680118689016}
   - component: {fileID: 1211745584681962875}
+  - component: {fileID: 6298225170524454619}
   - component: {fileID: 3791557402819687989}
   m_Layer: 5
   m_Name: SoundManager
@@ -643,6 +644,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e7d4bb74a6f3d9848a3d5de0ceaa2eed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_Player1SoundController
+  audiosource: {fileID: 0}
   Walk: {fileID: 8300000, guid: b68544c7d2361b440befe9471c61a20f, type: 3}
   Lay: {fileID: 8300000, guid: 8680c67dbe51a4041bdab6b5540f4353, type: 3}
   Push: {fileID: 8300000, guid: 49f73b0a1a4a0a3459cf423f72e0be5f, type: 3}
@@ -659,6 +661,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af8b436ba74be3a45ad688c138592ad8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_Player1SoundController
+  audiosource: {fileID: 0}
   Walk: {fileID: 8300000, guid: b68544c7d2361b440befe9471c61a20f, type: 3}
   Shoot: {fileID: 8300000, guid: 4642e8383626baf4780251f76c06ed90, type: 3}
   Hide: {fileID: 8300000, guid: cb2e7fc78aeecd0499f78f089fd68eb1, type: 3}
@@ -738,6 +741,20 @@ MonoBehaviour:
   Walk: {fileID: 8300000, guid: b68544c7d2361b440befe9471c61a20f, type: 3}
   Lay: {fileID: 8300000, guid: 8680c67dbe51a4041bdab6b5540f4353, type: 3}
   Grab: {fileID: 8300000, guid: 2aca465312cfc674e8d861d630ec7ae5, type: 3}
+--- !u!114 &6298225170524454619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3915945090328641280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2743cd62520dd045b25321cea98bd4c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MAN_SoundController
+  audiosource: {fileID: 461356015075971599}
+  GameOver: {fileID: 8300000, guid: 4eafd78c93bed7745bc12442c7fabf70, type: 3}
 --- !u!114 &3791557402819687989
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -750,6 +767,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 894fbef4ed023084bb56883135805bad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_CameraSoundController
+  audiosource: {fileID: 0}
   Idle: {fileID: 0}
 --- !u!1 &4360502239669921750
 GameObject:
@@ -1123,10 +1141,10 @@ RectTransform:
   - {fileID: 129772023089341978}
   m_Father: {fileID: 2273084894334300270}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &4719818611613597066
 GameObject:
@@ -2067,8 +2085,8 @@ GameObject:
   m_Component:
   - component: {fileID: 8310582368245143039}
   - component: {fileID: 6123701162043784709}
+  - component: {fileID: 7262813763842427435}
   - component: {fileID: 4737659241762742687}
-  - component: {fileID: 6816962958779355842}
   m_Layer: 0
   m_Name: Manager
   m_TagString: Untagged
@@ -2107,12 +2125,13 @@ MonoBehaviour:
   - {fileID: 903031463, guid: f27ea4e643f2b63419dd23058c8d6a4e, type: 3}
   - {fileID: 2142277552, guid: f27ea4e643f2b63419dd23058c8d6a4e, type: 3}
   framerate: 1.5
-  Dcount: 0
   Health: 1
-  manager: {fileID: 0}
+  manager: {fileID: 4737659241762742687}
   image: {fileID: 5205720835359110881}
   GO: {fileID: 7827637102934005504}
   timer: 0
+  soundC: {fileID: 6298225170524454619}
+  anim2: {fileID: 0}
 --- !u!114 &4737659241762742687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2418,11 +2437,11 @@ RectTransform:
   - {fileID: 7401751468063808091}
   m_Father: {fileID: 5562111315528851005}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0}
-  m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -100, y: 100}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 780, y: -365}
   m_SizeDelta: {x: 160, y: 150}
-  m_Pivot: {x: 1, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7949197866972523296
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2738,12 +2757,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -3145,27 +3164,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6823711865373740443, guid: 34c05d136653a714a95a644c19da48cc, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6816962958779355842}
+      insertIndex: 2
+      addedObject: {fileID: 7262813763842427435}
   m_SourcePrefab: {fileID: 100100000, guid: 34c05d136653a714a95a644c19da48cc, type: 3}
---- !u!65 &6816962958779355842
-BoxCollider:
+--- !u!114 &7262813763842427435
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7218110670784953549}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 4.022875, y: 0.2, z: 2.8691673}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf820219381662b4a818f4e6db91cb2e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MAN_RestartOption
+  RestartButton: {fileID: 0}
+  SIP: 0
+  currentSIP: 0
+  ChSIP: 0
