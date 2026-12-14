@@ -11,6 +11,7 @@ public class PSC_PlayerController1 : MonoBehaviour
     [SerializeField] float MaxForce = 1f; //Fuerza de arranque
     Vector2 moveInput;
     [SerializeField] float RotationSpeed = 10f; // Velocidad de rotacion
+    private float baserotation;
     [SerializeField] LayerMask InteractLayer; //Capa donde el interactor buscara colisiones
     [SerializeField] EN_IntTags interact = EN_IntTags.Null; //Variable que guarda los tipos de colisiones con las que interactua el interactor
     [SerializeField] float RadioInter = 0.1f; //Radio de busqueda del interactor
@@ -24,12 +25,15 @@ public class PSC_PlayerController1 : MonoBehaviour
     private Collider interactCollider; // Almacena el collider del interactor
     [SerializeField] Collider normalCollider;
     [SerializeField] Collider BoxCollider;
+    private bool GBox;
 
 
     [Header("Referencias a componentes")]
     [SerializeField] private Transform Interactor; //transform del interactor
     [SerializeField] GameObject RobotStand;
     [SerializeField] private GameObject Robot; //el robot que el jugador lleva
+    [SerializeField] GameObject boxhold;
+    private SOB_Box boxp;
     private GameObject Origin;
     private GameObject RobotThrow; //El robot que el jugador deja
     private MAN_Health Health;
@@ -52,6 +56,7 @@ public class PSC_PlayerController1 : MonoBehaviour
         shoot = GetComponent<PSC_PlayerShoot1>();
         rb = GetComponent<Rigidbody>();
         anim = GetComponent<Animator>();
+        baserotation = RotationSpeed;
     }
     void Start()
     {
@@ -110,7 +115,8 @@ public class PSC_PlayerController1 : MonoBehaviour
     void Movement()
     {
         if (Block) return;
-        if (Run) moveSpeed = SprintSpeed;
+        if (GBox) moveSpeed = Speed;
+        else if (Run) moveSpeed = SprintSpeed;
         else moveSpeed = Speed;
         Vector3 currentVelocity = rb.linearVelocity;
         Vector3 targetVelocity = new Vector3(moveInput.x, 0, moveInput.y) * moveSpeed;
@@ -181,7 +187,12 @@ public class PSC_PlayerController1 : MonoBehaviour
     {
         if (Block) return;
         moveInput = context.ReadValue<Vector2>();
-        if (Run) anim.SetBool("Run", true);
+        if (GBox)
+        {
+            anim.SetBool("Push", true);
+            soundC.playPush();
+        }
+        else if (Run) anim.SetBool("Run", true);
         else anim.SetBool("Run", false);
         if (context.performed)
         {
@@ -193,6 +204,7 @@ public class PSC_PlayerController1 : MonoBehaviour
         {
             anim.SetBool("Run", false);
             anim.SetBool("Move", false);
+            anim.SetBool("Push", false);
             //Habria que comprobar si el sonido que se esta haciendo en el manager es el de walk para si lo es que lo detenga
             soundC.StopSound();
         }
@@ -203,7 +215,17 @@ public class PSC_PlayerController1 : MonoBehaviour
         if (!context.performed) return;
         if (!Block)
         {
-            if (Interact == EN_IntTags.Buttons)
+            if (GBox)
+            {
+                RotationSpeed = baserotation;
+                boxhold.SetActive(false);
+                boxp.drop();
+                GBox = false;
+                notwsound = false;
+                normalCollider.enabled = true;
+                BoxCollider.enabled = false;
+            }
+            else if (Interact == EN_IntTags.Buttons)
             {
                 Block = true;
                 anim.SetTrigger("Button");
@@ -212,6 +234,17 @@ public class PSC_PlayerController1 : MonoBehaviour
                     Debug.Log("Boton");
                     button.Press();
                 }
+            }
+            else if (Interact == EN_IntTags.Box)
+            {
+                RotationSpeed = 10f;
+                boxp = interactCollider.GetComponent<SOB_Box>();
+                boxp.pick();
+                notwsound = true;
+                boxhold.SetActive(true);
+                GBox = true;
+                normalCollider.enabled = false;
+                BoxCollider.enabled = true;
             }
             else if (Interact == EN_IntTags.Robot)
             {
