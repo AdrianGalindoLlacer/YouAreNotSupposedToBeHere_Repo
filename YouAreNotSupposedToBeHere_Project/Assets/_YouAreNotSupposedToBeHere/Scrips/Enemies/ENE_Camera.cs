@@ -4,7 +4,7 @@ using UnityEngine;
 public class ENE_Camera : MonoBehaviour
 {
     [SerializeField] MAN_CameraSoundController soundC;
-    private bool animated = false;
+    [SerializeField] bool animated = false;
     Animator anim;
     [SerializeField] GameObject Vision; //Variable que guarda su rango de "daño"
     [SerializeField] float stunTime = 8f; //Duracion del PostIt en la lente
