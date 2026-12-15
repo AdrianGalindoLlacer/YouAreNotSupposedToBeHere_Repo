@@ -17599,38 +17599,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Foco Objetivo
       objectReference: {fileID: 0}
-    - target: {fileID: 4027669796293093981, guid: 27d8a2113e1c2c447908adcf61371796, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4027669796293093981, guid: 27d8a2113e1c2c447908adcf61371796, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
-    - target: {fileID: 5325170676360239527, guid: 27d8a2113e1c2c447908adcf61371796, type: 3}
-      propertyPath: m_Type
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5325170676360239527, guid: 27d8a2113e1c2c447908adcf61371796, type: 3}
-      propertyPath: m_Range
-      value: 3.77
-      objectReference: {fileID: 0}
-    - target: {fileID: 5325170676360239527, guid: 27d8a2113e1c2c447908adcf61371796, type: 3}
-      propertyPath: m_Color.b
-      value: 0.36078432
-      objectReference: {fileID: 0}
-    - target: {fileID: 5325170676360239527, guid: 27d8a2113e1c2c447908adcf61371796, type: 3}
-      propertyPath: m_Color.g
-      value: 0.86274517
-      objectReference: {fileID: 0}
-    - target: {fileID: 5325170676360239527, guid: 27d8a2113e1c2c447908adcf61371796, type: 3}
-      propertyPath: m_Color.r
-      value: 0.56078434
-      objectReference: {fileID: 0}
-    - target: {fileID: 5325170676360239527, guid: 27d8a2113e1c2c447908adcf61371796, type: 3}
-      propertyPath: m_Intensity
-      value: 2.36
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -52832,6 +52800,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 100112532}
     m_Modifications:
+    - target: {fileID: 797563784247997182, guid: ce4ff5af3af20654d81ad02bf9804c00, type: 3}
+      propertyPath: m_FadeFactor
+      value: 0.884
+      objectReference: {fileID: 0}
     - target: {fileID: 4321665310458028436, guid: ce4ff5af3af20654d81ad02bf9804c00, type: 3}
       propertyPath: m_Name
       value: DecalAvanzar
@@ -52846,7 +52818,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6505629543506854945, guid: ce4ff5af3af20654d81ad02bf9804c00, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.548
+      value: 2.07
       objectReference: {fileID: 0}
     - target: {fileID: 6505629543506854945, guid: ce4ff5af3af20654d81ad02bf9804c00, type: 3}
       propertyPath: m_LocalRotation.w
