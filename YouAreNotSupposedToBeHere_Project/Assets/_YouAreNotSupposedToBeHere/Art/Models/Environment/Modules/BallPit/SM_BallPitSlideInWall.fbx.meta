@@ -3,7 +3,22 @@ guid: 79d505042d5387b48b7c179822907482
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Edges
+    second: {fileID: 2100000, guid: 360bf166d396f0446b1a3d542ed213fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_Slide+Ladder
+    second: {fileID: 2100000, guid: b1f6b4c717d852a43918cfd2c65bc200, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Red
+    second: {fileID: 2100000, guid: 13758a029e681e147ba71ea797037b9a, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
