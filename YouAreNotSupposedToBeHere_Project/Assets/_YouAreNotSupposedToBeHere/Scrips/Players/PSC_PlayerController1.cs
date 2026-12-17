@@ -56,6 +56,8 @@ public class PSC_PlayerController1 : MonoBehaviour
         shoot = GetComponent<PSC_PlayerShoot1>();
         rb = GetComponent<Rigidbody>();
         anim = GetComponent<Animator>();
+        normalCollider = GetComponent<CapsuleCollider>();
+        BoxCollider = GetComponent<BoxCollider>();
         baserotation = RotationSpeed;
     }
     void Start()
