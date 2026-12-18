@@ -3,7 +3,17 @@ guid: 6c0d19967f1c15442a0416aaad3ddb69
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Edges
+    second: {fileID: 2100000, guid: 20d75e29d8dad4f41856cef46154f44c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Red
+    second: {fileID: 2100000, guid: a657a3e5dd869024db3a8bb941afdec3, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
