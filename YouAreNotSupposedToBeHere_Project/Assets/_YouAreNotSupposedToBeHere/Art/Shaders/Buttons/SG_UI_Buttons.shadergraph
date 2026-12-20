@@ -65,6 +65,9 @@
         },
         {
             "m_Id": "266e539f3af94fb992159e105549900d"
+        },
+        {
+            "m_Id": "a46d16d12c784f70aef05a51519734cd"
         }
     ],
     "m_GroupDatas": [],
@@ -274,6 +277,9 @@
             },
             {
                 "m_Id": "11222b87dd784a3aa9ec15712a31573a"
+            },
+            {
+                "m_Id": "a46d16d12c784f70aef05a51519734cd"
             }
         ]
     },
@@ -303,8 +309,8 @@
     "m_Type": "UnityEditor.Rendering.Canvas.ShaderGraph.CanvasData",
     "m_ObjectId": "016d48457c53468fa8a01956eda90171",
     "m_Version": 0,
-    "m_AlphaClip": false,
-    "m_DisableTint": false
+    "m_AlphaClip": true,
+    "m_DisableTint": true
 }
 
 {
@@ -1580,6 +1586,40 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.BlockNode",
+    "m_ObjectId": "a46d16d12c784f70aef05a51519734cd",
+    "m_Group": {
+        "m_Id": ""
+    },
+    "m_Name": "SurfaceDescription.AlphaClipThreshold",
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+        }
+    },
+    "m_Slots": [
+        {
+            "m_Id": "dd3761d47efa467898289e62147b6768"
+        }
+    ],
+    "synonyms": [],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": {
+        "m_SerializableColors": []
+    },
+    "m_SerializedDescriptor": "SurfaceDescription.AlphaClipThreshold"
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicVectorMaterialSlot",
     "m_ObjectId": "a5fd480f60f641769ec75c580d3f8218",
     "m_Id": 1,
@@ -2021,6 +2061,22 @@
         "z": 0.0,
         "w": 0.0
     },
+    "m_LiteralMode": false
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+    "m_ObjectId": "dd3761d47efa467898289e62147b6768",
+    "m_Id": 0,
+    "m_DisplayName": "Alpha Clip Threshold",
+    "m_SlotType": 0,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "AlphaClipThreshold",
+    "m_StageCapability": 2,
+    "m_Value": 0.5,
+    "m_DefaultValue": 0.5,
+    "m_Labels": [],
     "m_LiteralMode": false
 }
 
