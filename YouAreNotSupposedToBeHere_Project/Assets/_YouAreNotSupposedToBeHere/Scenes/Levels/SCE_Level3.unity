@@ -13160,6 +13160,17 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 359695260}
   m_Mesh: {fileID: 1690117694021424457, guid: 8062d958a18774e4db6883e7987d239b, type: 3}
+--- !u!114 &361805505 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1751229874176600630, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+  m_PrefabInstance: {fileID: 1221179695}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &364253213
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -72091,7 +72102,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31297b15572918243a1fdd56d46247bb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_CameraController
-  speed: 10
+  speed: 50
+  RotationR: {fileID: 2119095103}
+  RotationL: {fileID: 361805505}
 --- !u!4 &1382345486
 Transform:
   m_ObjectHideFlags: 0
@@ -96143,6 +96156,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2395442764262636691, guid: 7ef162e3389fd4d4091b0980771a9c50, type: 3}
   m_PrefabInstance: {fileID: 2118635898}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2119095103 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3081114847956229365, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+  m_PrefabInstance: {fileID: 1221179695}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &2133609031
 PrefabInstance:
   m_ObjectHideFlags: 0
