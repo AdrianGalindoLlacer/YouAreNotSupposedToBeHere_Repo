@@ -2626,12 +2626,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SOB_Slide
   enter: {fileID: 6857388961606881973}
-  exit: {fileID: 0}
   goal: {fileID: 0}
   Player: {fileID: 0}
   fakePlayerEnter: {fileID: 573693349778663089}
-  fakePlayerExit: {fileID: 0}
   Timer: 8
+  soundC: {fileID: 0}
 --- !u!4 &918166578585926667 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5dc06de27996cbf4e974350b5057e6db, type: 3}
@@ -2771,6 +2770,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 150c0540eb37d874f807e343983bc531, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e5134a27b66480745a078ca6a6ae3347, type: 2}
     - target: {fileID: 919132149155446097, guid: 150c0540eb37d874f807e343983bc531, type: 3}
       propertyPath: m_Name
       value: SM_SlideInWall_low
@@ -2808,12 +2811,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SOB_Slide
   enter: {fileID: 6857388961606881973}
-  exit: {fileID: 0}
   goal: {fileID: 0}
   Player: {fileID: 0}
   fakePlayerEnter: {fileID: 573693349778663089}
-  fakePlayerExit: {fileID: 0}
   Timer: 8
+  soundC: {fileID: 0}
 --- !u!65 &5937100952263215623
 BoxCollider:
   m_ObjectHideFlags: 0
