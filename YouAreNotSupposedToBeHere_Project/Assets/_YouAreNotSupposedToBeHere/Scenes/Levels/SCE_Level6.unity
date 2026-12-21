@@ -921,6 +921,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2395442764262636691, guid: 7ef162e3389fd4d4091b0980771a9c50, type: 3}
   m_PrefabInstance: {fileID: 124908693}
   m_PrefabAsset: {fileID: 0}
+--- !u!95 &127096049 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6116556392165721851, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+  m_PrefabInstance: {fileID: 514326232}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &129368411
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9462,6 +9467,10 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 688626824692904161, guid: aeccf0c575350a34ead6889d54f45d0d, type: 3}
+      propertyPath: Player
+      value: 
+      objectReference: {fileID: 1529691205}
+    - target: {fileID: 688626824692904161, guid: aeccf0c575350a34ead6889d54f45d0d, type: 3}
       propertyPath: soundC
       value: 
       objectReference: {fileID: 110297135}
@@ -12635,6 +12644,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2395442764262636691, guid: 7ef162e3389fd4d4091b0980771a9c50, type: 3}
   m_PrefabInstance: {fileID: 1781441907}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1783590781 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 8546419662977836335, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+  m_PrefabInstance: {fileID: 514326232}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1787730680
 PrefabInstance:
@@ -36633,11 +36647,11 @@ PrefabInstance:
     - target: {fileID: 8173527285665901726, guid: ba57fce5b3322184b9277e00c0a2ac07, type: 3}
       propertyPath: DoorLeft
       value: 
-      objectReference: {fileID: 580685926}
+      objectReference: {fileID: 1044486241}
     - target: {fileID: 8173527285665901726, guid: ba57fce5b3322184b9277e00c0a2ac07, type: 3}
       propertyPath: DoorRight
       value: 
-      objectReference: {fileID: 580685925}
+      objectReference: {fileID: 1044486240}
     - target: {fileID: 8174788831537614130, guid: ba57fce5b3322184b9277e00c0a2ac07, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
@@ -37685,11 +37699,11 @@ PrefabInstance:
     - target: {fileID: 8532893782337771712, guid: ba57fce5b3322184b9277e00c0a2ac07, type: 3}
       propertyPath: DoorLeft
       value: 
-      objectReference: {fileID: 580685926}
+      objectReference: {fileID: 1783590781}
     - target: {fileID: 8532893782337771712, guid: ba57fce5b3322184b9277e00c0a2ac07, type: 3}
       propertyPath: DoorRight
       value: 
-      objectReference: {fileID: 580685925}
+      objectReference: {fileID: 127096049}
     - target: {fileID: 8537317553700137672, guid: ba57fce5b3322184b9277e00c0a2ac07, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
@@ -38185,11 +38199,11 @@ PrefabInstance:
     - target: {fileID: 8699057531820861928, guid: ba57fce5b3322184b9277e00c0a2ac07, type: 3}
       propertyPath: DoorLeft
       value: 
-      objectReference: {fileID: 1044486241}
+      objectReference: {fileID: 580685926}
     - target: {fileID: 8699057531820861928, guid: ba57fce5b3322184b9277e00c0a2ac07, type: 3}
       propertyPath: DoorRight
       value: 
-      objectReference: {fileID: 1044486240}
+      objectReference: {fileID: 580685925}
     - target: {fileID: 8700690369222874529, guid: ba57fce5b3322184b9277e00c0a2ac07, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647

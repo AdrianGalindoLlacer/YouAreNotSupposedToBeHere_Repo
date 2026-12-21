@@ -56,6 +56,7 @@ public class SOB_Slide : MonoBehaviour
     {
         yield return new WaitForSeconds(Timer);
         fakePlayerEnter.SetActive(false);
+        Transport();
         //fakePlayerExit.SetActive(true);
         Player.SetActive(true);
         //exit.SetTrigger("SlideExit");//esta animacion tendra un evento de animacion que hara que se active EventExi y Transport

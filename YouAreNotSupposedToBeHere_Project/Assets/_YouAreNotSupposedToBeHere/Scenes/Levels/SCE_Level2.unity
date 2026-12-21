@@ -470,14 +470,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 34956504}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.20816772, y: 0, z: 0, w: 0.97809315}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 1.47, y: 6.48, z: 3.52}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 200379445}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 24.03, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &34956506
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -490,9 +490,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31297b15572918243a1fdd56d46247bb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_CameraController
-  speed: 0
-  RotationR: {fileID: 0}
-  RotationL: {fileID: 0}
+  speed: 50
+  RotationR: {fileID: 1342742228}
+  RotationL: {fileID: 1298920714}
 --- !u!1001 &47144468
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2523,6 +2523,54 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[3].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[3].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1299828038}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 34956506}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[3].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnPause
+      objectReference: {fileID: 0}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnRotation
+      objectReference: {fileID: 0}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[3].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MAN_SceneManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MAN_CameraController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[3].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 1841244806238270065, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
       propertyPath: Frame
       value: 
@@ -7337,6 +7385,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 800502645}
     - target: {fileID: 688626824692904161, guid: aeccf0c575350a34ead6889d54f45d0d, type: 3}
+      propertyPath: Timer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 688626824692904161, guid: aeccf0c575350a34ead6889d54f45d0d, type: 3}
       propertyPath: Player
       value: 
       objectReference: {fileID: 2051595629}
@@ -7353,9 +7405,17 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 800502645}
     - target: {fileID: 4862437959128340948, guid: aeccf0c575350a34ead6889d54f45d0d, type: 3}
+      propertyPath: Timer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4862437959128340948, guid: aeccf0c575350a34ead6889d54f45d0d, type: 3}
       propertyPath: Player
       value: 
       objectReference: {fileID: 2051595629}
+    - target: {fileID: 4862437959128340948, guid: aeccf0c575350a34ead6889d54f45d0d, type: 3}
+      propertyPath: soundC
+      value: 
+      objectReference: {fileID: 681212358}
     - target: {fileID: 7017321011935580735, guid: aeccf0c575350a34ead6889d54f45d0d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.9487498
@@ -8961,6 +9021,10 @@ PrefabInstance:
     - target: {fileID: 1394224295517352714, guid: 80fb1e7a099107846af002ccada6da24, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6377269675545718173, guid: 80fb1e7a099107846af002ccada6da24, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.86
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13312,6 +13376,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6661743358412596428, guid: 76890a475f052a24db598feca676213d, type: 3}
   m_PrefabInstance: {fileID: 1290116246}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1298920714 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1751229874176600630, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+  m_PrefabInstance: {fileID: 681212357}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &1299720437
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13374,6 +13449,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2395442764262636691, guid: 7ef162e3389fd4d4091b0980771a9c50, type: 3}
   m_PrefabInstance: {fileID: 1299720437}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1299828038 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4737659241762742687, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+  m_PrefabInstance: {fileID: 681212357}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e392600b2f2ac9c428a459b51295327b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MAN_SceneManager
 --- !u!1001 &1304414233
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13836,6 +13922,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74e16abe0fd8b5e4bbe01b1572d9f01d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SOB_Robot
+--- !u!114 &1342742228 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3081114847956229365, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+  m_PrefabInstance: {fileID: 681212357}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &1353049244
 PrefabInstance:
   m_ObjectHideFlags: 0
