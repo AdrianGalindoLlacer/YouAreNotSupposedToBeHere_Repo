@@ -5702,6 +5702,16 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+--- !u!95 &310323078 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 8546419662977836335, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+  m_PrefabInstance: {fileID: 310323077}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &310323079 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6116556392165721851, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+  m_PrefabInstance: {fileID: 310323077}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &314246639
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9078,6 +9088,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6408089989045516561, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
   m_PrefabInstance: {fileID: 370469527}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &370469529 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7479740714684263248, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+  m_PrefabInstance: {fileID: 370469527}
+  m_PrefabAsset: {fileID: 0}
 --- !u!82 &372493184 stripped
 AudioSource:
   m_CorrespondingSourceObject: {fileID: 4144524522488026901, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
@@ -9164,6 +9179,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1002372781}
     m_Modifications:
+    - target: {fileID: 4346774048969413325, guid: 82d00ebdb24f2c8499a262c072f1f6e8, type: 3}
+      propertyPath: place
+      value: 
+      objectReference: {fileID: 370469529}
+    - target: {fileID: 4346774048969413325, guid: 82d00ebdb24f2c8499a262c072f1f6e8, type: 3}
+      propertyPath: origin
+      value: 
+      objectReference: {fileID: 511366387}
     - target: {fileID: 5359621587284641060, guid: 82d00ebdb24f2c8499a262c072f1f6e8, type: 3}
       propertyPath: m_Name
       value: SM_PushBox
@@ -12079,6 +12102,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2395442764262636691, guid: 7ef162e3389fd4d4091b0980771a9c50, type: 3}
   m_PrefabInstance: {fileID: 509508799}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &511366386
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 511366387}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &511366387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 511366386}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -19.11, y: 0.00323, z: 1.81}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &511407625
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27046,11 +27100,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2395442764262636691, guid: 7ef162e3389fd4d4091b0980771a9c50, type: 3}
   m_PrefabInstance: {fileID: 1101610406}
-  m_PrefabAsset: {fileID: 0}
---- !u!95 &1105627357 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 7603678623021436461, guid: 6399c7db951dbda42b3e2efe3dfa5511, type: 3}
-  m_PrefabInstance: {fileID: 328935962}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1115162621
 PrefabInstance:
@@ -53189,6 +53238,16 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+--- !u!95 &1123539876 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 8546419662977836335, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+  m_PrefabInstance: {fileID: 1123539875}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1123539877 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6116556392165721851, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+  m_PrefabInstance: {fileID: 1123539875}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1125235226
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -63442,11 +63501,11 @@ PrefabInstance:
     - target: {fileID: 5082237594267915175, guid: 60e7884bdc4bde640b268e4a5d0adf16, type: 3}
       propertyPath: DoorLeft
       value: 
-      objectReference: {fileID: 1975122586}
+      objectReference: {fileID: 310323078}
     - target: {fileID: 5082237594267915175, guid: 60e7884bdc4bde640b268e4a5d0adf16, type: 3}
       propertyPath: DoorRight
       value: 
-      objectReference: {fileID: 1105627357}
+      objectReference: {fileID: 310323079}
     - target: {fileID: 7287868646082582440, guid: 60e7884bdc4bde640b268e4a5d0adf16, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.06
@@ -70286,11 +70345,11 @@ PrefabInstance:
     - target: {fileID: 7571569064151837556, guid: b766bcf05f8b08a4abdddf5736987700, type: 3}
       propertyPath: DoorLeft
       value: 
-      objectReference: {fileID: 320248540}
+      objectReference: {fileID: 1123539876}
     - target: {fileID: 7571569064151837556, guid: b766bcf05f8b08a4abdddf5736987700, type: 3}
       propertyPath: DoorRight
       value: 
-      objectReference: {fileID: 2133862544}
+      objectReference: {fileID: 1123539877}
     - target: {fileID: 7571569064151837556, guid: b766bcf05f8b08a4abdddf5736987700, type: 3}
       propertyPath: RobotCont
       value: 
@@ -70476,11 +70535,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2395442764262636691, guid: 7ef162e3389fd4d4091b0980771a9c50, type: 3}
   m_PrefabInstance: {fileID: 1972481886}
-  m_PrefabAsset: {fileID: 0}
---- !u!95 &1975122586 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 1348705179910620499, guid: 6399c7db951dbda42b3e2efe3dfa5511, type: 3}
-  m_PrefabInstance: {fileID: 328935962}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1975863405
 PrefabInstance:
@@ -78534,3 +78588,4 @@ SceneRoots:
   - {fileID: 1301097714}
   - {fileID: 1964402721}
   - {fileID: 1813965270}
+  - {fileID: 511366387}

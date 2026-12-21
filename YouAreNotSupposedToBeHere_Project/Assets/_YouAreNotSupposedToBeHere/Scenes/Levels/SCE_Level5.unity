@@ -14656,6 +14656,10 @@ PrefabInstance:
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4153844260254282169, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4153844260254282169, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -15355,6 +15359,18 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: 5168578621371687274, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+      propertyPath: soundC
+      value: 
+      objectReference: {fileID: 1917745926}
+    - target: {fileID: 5168578621371687274, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+      propertyPath: DoorLeft
+      value: 
+      objectReference: {fileID: 1016843858}
+    - target: {fileID: 5168578621371687274, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+      propertyPath: DoorRight
+      value: 
+      objectReference: {fileID: 1016843857}
     - target: {fileID: 5170583725713859743, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
@@ -16343,6 +16359,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: 6745140280865050144, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+      propertyPath: StandRobot
+      value: 
+      objectReference: {fileID: 1725837376}
     - target: {fileID: 6766402784526463391, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
@@ -17560,6 +17580,10 @@ PrefabInstance:
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8600785840849271713, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8600785840849271713, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
@@ -17921,6 +17945,16 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+--- !u!95 &1016843857 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 1388462561579877666, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+  m_PrefabInstance: {fileID: 1016843856}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1016843858 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 3547828878258874102, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+  m_PrefabInstance: {fileID: 1016843856}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1021464394
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27925,6 +27959,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e392600b2f2ac9c428a459b51295327b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MAN_SceneManager
+--- !u!114 &1917745926 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2131657041625691813, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+  m_PrefabInstance: {fileID: 1917745924}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 264d5acea93148c4ca72fdd8ac3b27d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MAN_DoorSoundController
 --- !u!1001 &1921641159
 PrefabInstance:
   m_ObjectHideFlags: 0
