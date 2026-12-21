@@ -11357,15 +11357,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1741733849981554764, guid: 8a46fb6ea075416409793be6cf273cf5, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 2147483647
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2764049496776024278, guid: 8a46fb6ea075416409793be6cf273cf5, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 2147483647
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4538674219023516237, guid: 8a46fb6ea075416409793be6cf273cf5, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 2147483647
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4644617899803294210, guid: 8a46fb6ea075416409793be6cf273cf5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -11413,11 +11413,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5422105200213254328, guid: 8a46fb6ea075416409793be6cf273cf5, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 2147483647
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8512937805106139380, guid: 8a46fb6ea075416409793be6cf273cf5, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 2147483647
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8646996912738314269, guid: 8a46fb6ea075416409793be6cf273cf5, type: 3}
       propertyPath: soundC
@@ -11426,11 +11426,11 @@ PrefabInstance:
     - target: {fileID: 8646996912738314269, guid: 8a46fb6ea075416409793be6cf273cf5, type: 3}
       propertyPath: DoorLeft
       value: 
-      objectReference: {fileID: 1022300829}
+      objectReference: {fileID: 524296784}
     - target: {fileID: 8646996912738314269, guid: 8a46fb6ea075416409793be6cf273cf5, type: 3}
       propertyPath: DoorRight
       value: 
-      objectReference: {fileID: 1022300830}
+      objectReference: {fileID: 1788979540}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11811,6 +11811,11 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: 8332023862700450377, guid: 5306afa55051da844a0224d79ff01989, type: 3}
   m_PrefabInstance: {fileID: 1057548035}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &524296784 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 8546419662977836335, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+  m_PrefabInstance: {fileID: 1738024703}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &524891411
 PrefabInstance:
@@ -15521,11 +15526,11 @@ PrefabInstance:
     - target: {fileID: 4346774048969413325, guid: 82d00ebdb24f2c8499a262c072f1f6e8, type: 3}
       propertyPath: place
       value: 
-      objectReference: {fileID: 696093577}
+      objectReference: {fileID: 1125364488}
     - target: {fileID: 4346774048969413325, guid: 82d00ebdb24f2c8499a262c072f1f6e8, type: 3}
       propertyPath: origin
       value: 
-      objectReference: {fileID: 1125364488}
+      objectReference: {fileID: 696093577}
     - target: {fileID: 5359621587284641060, guid: 82d00ebdb24f2c8499a262c072f1f6e8, type: 3}
       propertyPath: m_Name
       value: SM_PushBox (2)
@@ -22887,16 +22892,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6399c7db951dbda42b3e2efe3dfa5511, type: 3}
---- !u!95 &1022300829 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 1348705179910620499, guid: 6399c7db951dbda42b3e2efe3dfa5511, type: 3}
-  m_PrefabInstance: {fileID: 1022300828}
-  m_PrefabAsset: {fileID: 0}
---- !u!95 &1022300830 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 7603678623021436461, guid: 6399c7db951dbda42b3e2efe3dfa5511, type: 3}
-  m_PrefabInstance: {fileID: 1022300828}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1025829135
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -39235,6 +39230,11 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: 3930712651226395515, guid: b8162083f9fdb26499fbc0bce7c5e430, type: 3}
   m_PrefabInstance: {fileID: 1143811436}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1788979540 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6116556392165721851, guid: b6878f5e0a64acd4f960cd381864c1fa, type: 3}
+  m_PrefabInstance: {fileID: 1738024703}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1789491399
 PrefabInstance:
