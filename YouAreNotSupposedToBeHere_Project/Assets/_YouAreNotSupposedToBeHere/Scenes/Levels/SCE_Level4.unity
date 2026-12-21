@@ -646,7 +646,7 @@ PrefabInstance:
     - target: {fileID: 3945075675326126640, guid: 76890a475f052a24db598feca676213d, type: 3}
       propertyPath: Robot
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1644896836}
     - target: {fileID: 3945075675326126640, guid: 76890a475f052a24db598feca676213d, type: 3}
       propertyPath: Passage
       value: 
@@ -2387,6 +2387,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3945075675326126640, guid: 76890a475f052a24db598feca676213d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6202836919442238239, guid: 76890a475f052a24db598feca676213d, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
