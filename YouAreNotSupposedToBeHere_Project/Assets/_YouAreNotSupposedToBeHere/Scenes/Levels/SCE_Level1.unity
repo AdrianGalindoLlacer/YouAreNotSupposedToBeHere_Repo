@@ -12914,6 +12914,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2242760302946812451, guid: 82d00ebdb24f2c8499a262c072f1f6e8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2242760302946812451, guid: 82d00ebdb24f2c8499a262c072f1f6e8, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
@@ -15210,15 +15214,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2460814900033703907, guid: 23b8e0d078a46df49863eada1fc883e7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.57
+      value: 0.609
       objectReference: {fileID: 0}
     - target: {fileID: 2460814900033703907, guid: 23b8e0d078a46df49863eada1fc883e7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.31
+      value: 0.081
       objectReference: {fileID: 0}
     - target: {fileID: 2460814900033703907, guid: 23b8e0d078a46df49863eada1fc883e7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.639
+      value: -0.916
       objectReference: {fileID: 0}
     - target: {fileID: 2460814900033703907, guid: 23b8e0d078a46df49863eada1fc883e7, type: 3}
       propertyPath: m_LocalRotation.w
@@ -17750,6 +17754,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 131779170580702888, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_Color.b
+      value: 0.89019614
+      objectReference: {fileID: 0}
+    - target: {fileID: 131779170580702888, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_Color.g
+      value: 0.38431376
+      objectReference: {fileID: 0}
+    - target: {fileID: 131779170580702888, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6784314
+      objectReference: {fileID: 0}
+    - target: {fileID: 131779170580702888, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_Intensity
+      value: 19.8
+      objectReference: {fileID: 0}
     - target: {fileID: 1570305629947498390, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
       propertyPath: m_ActionEvents.Array.data[8].m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -17790,6 +17810,10 @@ PrefabInstance:
       propertyPath: Frame
       value: 
       objectReference: {fileID: 1504134268}
+    - target: {fileID: 4742873420899393784, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6027447187065742251, guid: 9bd27250acae80f4ca2b15d0a00da341, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.327321
@@ -44747,7 +44771,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2460814900033703907, guid: 23b8e0d078a46df49863eada1fc883e7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.387
+      value: 0.129
       objectReference: {fileID: 0}
     - target: {fileID: 2460814900033703907, guid: 23b8e0d078a46df49863eada1fc883e7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -45143,7 +45167,7 @@ PrefabInstance:
       insertIndex: 22
       addedObject: {fileID: 1466879669}
     - targetCorrespondingSourceObject: {fileID: 862630045673527070, guid: ed73a234d89fab04cbe63a86d9ec69b7, type: 3}
-      insertIndex: 25
+      insertIndex: -1
       addedObject: {fileID: 1199623293}
     - targetCorrespondingSourceObject: {fileID: 862630045673527070, guid: ed73a234d89fab04cbe63a86d9ec69b7, type: 3}
       insertIndex: -1
