@@ -97,6 +97,7 @@ public class PSC_PlayerController1 : MonoBehaviour
     {
         if (col.CompareTag("Robot")) return EN_IntTags.Robot;
         if (col.CompareTag("Buttons")) return EN_IntTags.Buttons;
+        if (col.CompareTag("ButtonB")) return EN_IntTags.ButtonB;
         if (col.CompareTag("Stand")) return EN_IntTags.Stand;
         if (col.CompareTag("Box")) return EN_IntTags.Box;
         return EN_IntTags.Null;
@@ -232,6 +233,16 @@ public class PSC_PlayerController1 : MonoBehaviour
                 Block = true;
                 anim.SetTrigger("Button");
                 if (interactCollider.TryGetComponent(out SOB_Button button))
+                {
+                    Debug.Log("Boton");
+                    button.Press();
+                }
+            }
+            else if (Interact == EN_IntTags.ButtonB)
+            {
+                Block = true;
+                anim.SetTrigger("Button");
+                if (interactCollider.TryGetComponent(out SOB_ButtonBullet button))
                 {
                     Debug.Log("Boton");
                     button.Press();

@@ -76,6 +76,7 @@ public class PSC_PlayerController2 : MonoBehaviour
     {
         if (col.CompareTag("Slide")) return EN_IntTags.Slide;
         if (col.CompareTag("Buttons")) return EN_IntTags.Buttons;
+        if (col.CompareTag("ButtonB")) return EN_IntTags.ButtonB;
         if (col.CompareTag("Hideout")) return EN_IntTags.Hideout;
         return EN_IntTags.Null;
     }
