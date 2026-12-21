@@ -10878,6 +10878,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2395442764262636691, guid: 7ef162e3389fd4d4091b0980771a9c50, type: 3}
   m_PrefabInstance: {fileID: 1616658639}
   m_PrefabAsset: {fileID: 0}
+--- !u!82 &910513963 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 1915657695285768793, guid: 58c551c19f7bf754aa1755f023e27ec0, type: 3}
+  m_PrefabInstance: {fileID: 1016843856}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &912613455 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2395442764262636691, guid: 7ef162e3389fd4d4091b0980771a9c50, type: 3}
@@ -28020,6 +28025,10 @@ PrefabInstance:
       propertyPath: audiosource
       value: 
       objectReference: {fileID: 1866588990}
+    - target: {fileID: 1211745584681962875, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
+      propertyPath: audiosource
+      value: 
+      objectReference: {fileID: 910513963}
     - target: {fileID: 2273084894334300270, guid: 6cf332435d23c4a4c986caf61c3d1280, type: 3}
       propertyPath: m_Pivot.x
       value: 0
